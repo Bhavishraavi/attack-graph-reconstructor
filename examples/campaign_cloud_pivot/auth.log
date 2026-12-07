@@ -1,0 +1,6 @@
+Dec  6 09:59:11 bastion-01 sshd[1201]: Accepted publickey for sre-alice from 10.0.2.51 port 51204 ssh2
+Dec  6 10:03:01 bastion-01 sshd[3100]: Failed password for deploy from 185.220.101.42 port 40011 ssh2
+Dec  6 10:03:04 bastion-01 sshd[3101]: Failed password for deploy from 185.220.101.42 port 40012 ssh2
+Dec  6 10:03:07 bastion-01 sshd[3102]: Failed password for deploy from 185.220.101.42 port 40013 ssh2
+Dec  6 10:03:15 bastion-01 sshd[3103]: Accepted password for deploy from 185.220.101.42 port 40014 ssh2
+Dec  6 10:04:02 bastion-01 sudo[3110]: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/cat /home/deploy/.aws/credentials
